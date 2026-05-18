@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Recipe Saver",
+  "version": "0.0.1",
+  "description": "Save recipe pages to your recipe-saver account.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://localhost:8000/*"]
+}
